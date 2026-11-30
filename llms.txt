@@ -30,6 +30,7 @@
 - [Translate English video to Turkish](https://a19200332.github.io/linguareel-site/translate-video-to-turkish.html)
 - [Translate English video to Japanese](https://a19200332.github.io/linguareel-site/translate-video-to-japanese.html)
 - [Free video translator trial](https://a19200332.github.io/linguareel-site/free-video-translator.html)
+- [Video translation cost explained](https://a19200332.github.io/linguareel-site/video-translation-cost.html)
 - [Add subtitles to a video automatically](https://a19200332.github.io/linguareel-site/add-subtitles-to-video.html)
 - [Video translator for YouTube](https://a19200332.github.io/linguareel-site/video-translator-for-youtube.html)
 - [Podcast translation](https://a19200332.github.io/linguareel-site/podcast-translation.html)
