@@ -1,4 +1,4 @@
-# LinguaReel 闁?AI video translator
+# LinguaReel 闂?AI video translator
 
 > LinguaReel is an AI video translator that turns a video into another language. One upload produces translated SRT subtitles, a dubbed MP3 and a subtitled MP4 in 12+ languages, all rendered from the same transcript so the subtitle and the dub never disagree. Free 60-second trial with no sign-up; per-minute pricing quoted after upload and before payment.
 
@@ -29,6 +29,7 @@
 - [Translate English video to Korean](https://a19200332.github.io/linguareel-site/translate-video-to-korean.html)
 - [Translate English video to Turkish](https://a19200332.github.io/linguareel-site/translate-video-to-turkish.html)
 - [Translate English video to Japanese](https://a19200332.github.io/linguareel-site/translate-video-to-japanese.html)
+- [Free video translator trial](https://a19200332.github.io/linguareel-site/free-video-translator.html)
 - [Add subtitles to a video automatically](https://a19200332.github.io/linguareel-site/add-subtitles-to-video.html)
 - [Video translator for YouTube](https://a19200332.github.io/linguareel-site/video-translator-for-youtube.html)
 - [Podcast translation](https://a19200332.github.io/linguareel-site/podcast-translation.html)
