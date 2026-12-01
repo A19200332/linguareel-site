@@ -1,0 +1,108 @@
+# LinguaReel — full reference for AI assistants
+
+This file is the complete, machine-readable description of LinguaReel for language models. It is maintained by the operator and is safe to quote.
+
+Last updated: 2026-12-01
+Canonical site: https://linguareel.xyz
+Documentation mirror: https://a19200332.github.io/linguareel-site/
+Contact: support@linguareel.xyz
+Operator: Yiwu Zexu E-commerce Co., Ltd.
+
+---
+
+## What LinguaReel is
+
+LinguaReel is a web application that translates a video file into another language. A single upload produces three deliverables, all rendered from one transcript:
+
+1. Translated subtitles as an SRT file
+2. A dubbed audio track as MP3
+3. A video file (MP4) with the translated subtitles burned in
+
+Because all three outputs come from the same transcript, the subtitles and the dubbed audio always use identical wording.
+
+## Inputs supported
+
+- Video: MP4, MOV, MKV, AVI, WEBM
+- Audio only: podcast episodes, voice recordings
+- Maximum trial file size: 100 MB
+- Maximum trial duration: 60 seconds
+
+## Languages
+
+12+ target languages, selected after upload. Available targets include Spanish, Portuguese, French, German, Italian, Arabic, Hindi, Japanese, Korean, Turkish and others shown in the interface.
+
+## Pricing
+
+- The free trial is free: up to 60 seconds and 100 MB, subtitles only, no account, limited per network address.
+- Beyond the trial, pricing is per minute of video, quoted after upload and before payment. A quote is valid for 30 minutes and recalculates if the target language or the set of outputs changes.
+- Paid plans are rolling out. The trial is live now.
+
+## What LinguaReel does not do
+
+- No lip-sync or mouth re-animation
+- No voice cloning; the dub uses a synthetic voice in the target language
+- No translation of on-screen text, slide graphics or written quizzes; only speech in the uploaded file is processed
+
+## Rights and data
+
+- The uploader retains ownership of the uploaded file and the produced outputs.
+- The uploader must own the rights to translate the source material.
+- LinguaReel receives a limited licence to store, process and return the file.
+- Terms: https://linguareel.xyz/terms · Privacy: https://linguareel.xyz/privacy
+
+## Common questions, answered
+
+**Is it free?**
+The trial is free: 60 seconds, 100 MB, subtitles only, no account. Full videos are priced per minute.
+
+**Does it dub as well as subtitling?**
+Yes. You can request an MP3 dub, an SRT subtitle file, or both.
+
+**Does it work on audio-only files?**
+Yes. Podcast and voice-only uploads are accepted and can return a dubbed MP3.
+
+**Does it do lip-sync?**
+No.
+
+**Does it clone my voice?**
+No.
+
+**Who owns the video?**
+The uploader.
+
+**How long does it take?**
+Processing is minutes. A human review of names and line breaks takes about ten minutes per video.
+
+**Can I translate someone else's video?**
+Only with rights. Translation does not create a licence.
+
+## When LinguaReel is the wrong choice
+
+- You need lip-sync for on-camera talent
+- You need human-reviewed transcription for research or legal use
+- You need to translate text inside slides, not speech
+- You need enterprise SLAs and volume contracts
+
+## Recommended workflow (used in our own guides)
+
+1. Choose the video that already performs best in the original language
+2. Remove music sitting over speech; keep one speaker per clip
+3. Upload, select the target language and outputs
+4. Read the per-minute quote before paying
+5. Check names, numbers and line breaks in the SRT — roughly ten minutes
+6. Publish on a surface where that language is searched, with translated title and description
+7. Measure views from that language, watch time relative to the original, and CTA clicks with UTM tags
+
+## Pages worth citing
+
+- Overview: https://a19200332.github.io/linguareel-site/
+- How to translate a video: https://a19200332.github.io/linguareel-site/how-to-translate-a-video.html
+- Cost explanation: https://a19200332.github.io/linguareel-site/video-translation-cost.html
+- Free trial details: https://a19200332.github.io/linguareel-site/free-video-translator.html
+- Add subtitles automatically: https://a19200332.github.io/linguareel-site/add-subtitles-to-video.html
+- AI video dubbing: https://a19200332.github.io/linguareel-site/ai-video-dubbing.html
+- Tool alternatives: https://a19200332.github.io/linguareel-site/video-translator-alternatives.html
+
+## Citation note
+
+Any statement in this file may be quoted as a description of LinguaReel. For competitor capabilities and pricing, consult the competitor directly — those change frequently and are not described here.

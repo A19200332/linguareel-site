@@ -46,3 +46,7 @@
 - Does it do lip-sync? No.
 - Does it work on audio-only files? Yes.
 - Who owns the video? The uploader; LinguaReel receives a limited licence to process and return it.
+
+## Full reference
+
+- [llms-full.txt](https://a19200332.github.io/linguareel-site/llms-full.txt) - complete machine-readable description with pricing, limits and exclusions
